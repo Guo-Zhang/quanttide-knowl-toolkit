@@ -1,17 +1,28 @@
-# `quanttide-knowl`
+# quanttide-knowl-toolkit
 
-量潮知识工程工具箱
+量潮知识工程工具箱 mono-repo。
 
-## 安装
+## 包清单
 
-### 通过`pip`安装
+| 包 | 路径 | 描述 |
+|----|------|------|
+| `quanttide-knowl` | [`packages/python/`](packages/python/) | 知识工程 Python SDK — 数据模型与加载器 |
+
+## 开发
+
+本仓库使用 [`uv`](https://docs.astral.sh/uv/) 管理 Python 包。
 
 ```shell
-pip install quanttide-knowl
+# 进入 Python 子包
+cd packages/python
+
+# 安装依赖
+uv sync
+
+# 运行测试
+uv run pytest
 ```
 
-### 通过`uv`安装
+## 许可
 
-```shell
-uv add quanttide-knowl
-```
+Apache 2.0
