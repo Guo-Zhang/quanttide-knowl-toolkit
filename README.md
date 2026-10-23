@@ -1,6 +1,6 @@
 # quanttide-knowl-toolkit
 
-量潮知识工程工具箱 mono-repo。
+量潮知识工程标准库 mono-repo。
 
 ## 包清单
 
